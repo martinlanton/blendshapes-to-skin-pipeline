@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "blendshapes-to-skin-pipeline"
-version = "0.6.0"
+version = "0.7.0"
 description = "Turns facial blendshapes into a skinned rig: optimizes the joint layout, then compresses the blendshapes into skinning"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -26,8 +26,8 @@ classifiers = [
 ]
 # The solver packages are not on PyPI; they install from their repositories.
 dependencies = [
-    "metacompskin @ git+https://github.com/martinlanton/meta-compskin.git@v0.6.0",  # first with the alpha estimator
-    "facial-joints-layout @ git+https://github.com/martinlanton/facial-joints-layout.git@v0.6.0",
+    "metacompskin @ git+https://github.com/martinlanton/meta-compskin.git@v0.7.0",  # the matching release: the three packages share version numbers
+    "facial-joints-layout @ git+https://github.com/martinlanton/facial-joints-layout.git@v0.7.0",
 ]
 
 [project.optional-dependencies]
